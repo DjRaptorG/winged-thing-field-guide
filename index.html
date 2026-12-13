@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winged Thing Field Guide | Amy of Port Gulf Hollow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <p class="kicker">PORT GULF HOLLOW // FIELD NOTES // VOL. 1</p>
+    <h1>WINGED THING<br>FIELD GUIDE</h1>
+    <p class="lede">Notes from the pine line, the roost, and the dusk fold. Written by Amy, who keeps the pencil and the ink and sometimes forgets which one she used.</p>
+    <nav>
+      <a href="#sightings">Sightings</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#roost">Roost</a>
+      <a href="#dusk">Dusk Fold</a>
+      <a href="#log">Log</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sightings" class="card">
+      <h2>01 // Sightings</h2>
+      <p>Something with wings has been seen over the pine line on the far side of the marsh road. Never close. Never in good light. Always with a sound like a cloth being shaken out.</p>
+      <ul class="facts">
+        <li><span>Size</span> roughly a heron, maybe bigger when it turns</li>
+        <li><span>Color</span> dark, with a green-blue shimmer when the sun is low</li>
+        <li><span>Eyes</span> two small lights, not red, not gold, somewhere between</li>
+        <li><span>Best time</span> the blue hour, right after the sun leaves the water</li>
+      </ul>
+    </section>
+
+    <section id="tracks" class="card">
+      <h2>02 // Tracks</h2>
+      <p>Three-toed prints in the sand beside the pine line. Each toe ends in a little dig. I sketched them twice because the first sketch looked like a bird and I did not think that was fair to the prints.</p>
+      <div class="sketch" role="img" aria-label="Sketch of three-toed prints with claw marks">
+        <svg viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#ff2bd6" stroke-width="2">
+            <path d="M40 20 L30 45 M40 20 L48 46 M40 20 L40 52"/>
+            <path d="M120 60 L110 85 M120 60 L128 86 M120 60 L120 92"/>
+            <path d="M200 25 L190 50 M200 25 L208 51 M200 25 L200 57"/>
+          </g>
+          <g fill="#00f0ff" opacity="0.8">
+            <circle cx="40" cy="22" r="6"/>
+            <circle cx="120" cy="62" r="6"/>
+            <circle cx="200" cy="27" r="6"/>
+          </g>
+        </svg>
+        <p class="caption">Prints by the pine line. Holes marked in cyan, toes in magenta.</p>
+      </div>
+    </section>
+
+    <section id="roost" class="card">
+      <h2>03 // Roost and Pine Holes</h2>
+      <p>The roost is in the big pines past the dunes. The trunks range from ash brown near the top to nearly black where the sap has run for years. There are round holes in the trunks, about the width of a fist, and they all face the water.</p>
+      <p class="note">Note in ink: the holes are not nests. Nothing has laid eggs in them. Something sleeps in them, or sits in them, and leaves feathers the color of wet slate.</p>
+    </section>
+
+    <section id="dusk" class="card">
+      <h2>04 // Dusk Fold</h2>
+      <p>At dusk the thing folds. That is the only word I have for it. Wings come in, shape collapses, and for a moment it looks like a coat hung on a branch. Then it opens again and it is gone.</p>
+      <p>I drew a resin well beside the pine holes too. Sap pools at the base of the trunk in a dark ring. Whatever lands there leaves it shining in the morning.</p>
+    </section>
+
+    <section id="log" class="card">
+      <h2>05 // Field Log</h2>
+      <form id="logForm">
+        <label for="entry">Add a sighting to the log</label>
+        <textarea id="entry" rows="3" placeholder="Where, when, what it looked like..."></textarea>
+        <button type="submit">Pin it to the wall</button>
+      </form>
+      <ol id="logList" class="log"></ol>
+      <p class="small">Entries are saved on this device only.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Field guide by Amy, raptor, Port Gulf Hollow. Hosted on the B-Side. Find more at <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a>.</p>
+    <p class="small">Static Pages. No trackers. Probably not a cryptid, but keep your eyes up.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
